@@ -1,9 +1,6 @@
 # LaunchBox 官网
 
-LaunchBox 的静态官网源码，托管于 GitHub Pages。
-
-- 在线访问：<https://macappbox.github.io/launchbox/>
-- 项目仓库：<https://github.com/macappbox/launchbox>
+LaunchBox 的静态官网页面。
 
 ## 本地预览
 
@@ -23,7 +20,7 @@ styles.css       样式（响应式，浅色主题）
 script.js        预览切换、移动端导航、滚动渐入
 assets/          图标与 WebP 截图（由 docs/ 原图压缩而来）
 downloads/       LaunchBox Universal 授权版安装包 Zip
-.nojekyll        让 GitHub Pages 原样发布静态文件
+.nojekyll        静态文件占位，兼容各类静态托管
 build_inline.py / build_deploy.py / deploy.js  本地打包辅助脚本（不参与发布）
 ```
 
