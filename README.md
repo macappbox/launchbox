@@ -2,6 +2,11 @@
 
 LaunchBox 的静态官网页面。
 
+## 在线访问
+
+- 官网：<https://macappbox.github.io/launchbox/>
+- MacAppBox：<https://www.macappbox.com/a/launchbox.html>
+
 ## 本地预览
 
 ```bash
