@@ -25,3 +25,4 @@ build_inline.py / build_deploy.py / deploy.js  本地打包辅助脚本（不参
 ```
 
 图片素材来自 LaunchBox 项目 `docs/` 下的真机截图与应用图标，使用 Pillow 缩放并转为 WebP 以控制体积。更新安装包时，直接替换 `downloads/LaunchBox-licensed-universal-macOS14.0.zip` 即可；页面内所有下载入口都指向该文件。
+
